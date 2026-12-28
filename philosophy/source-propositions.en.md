@@ -119,7 +119,7 @@ Source: author discussion on 2026-12-28, reconstructed with AI assistance.
 | HP-051 | Everyone should have the right and opportunity to understand the source of their fear at any time. Removing ignorance is envisaged as a means of eliminating fear; universality of the causal relationship requires testing. | V, H |
 | HP-052 | Openness of knowledge entails accessibility of all data and the ability to learn how events and actions actually occurred through scientific and technological recording. Completeness and reliability are project goals. | V, P |
 | HP-053 | The author hypothesizes that closedness arises from prior fears, limitations, illness and involuntariness, and that voluntary openness brings pleasure. See HP-044. | H |
-| HP-054 | The treatise concerns human existence and well-being. AI feelings, consciousness and rights are outside the author's current work and are left to external research; the author does not claim deep expertise in this area. These issues are not developed in the treatise or a separate Happinism Lab project. | Authorial scope limitation |
+| HP-054 | The treatise concerns human existence and well-being. AI is considered in the context of technological assistance to humans. | Authorial scope limitation |
 
 AI security, hacking and misuse are deferred for separate discussion. The historical telephone analogy illustrates possible changes in attitudes toward technology but does not establish safety. Interpretability, reliability of signals, data access boundaries and physiological foundations of openness require investigation. These qualifications are AI editorial clarifications, not new authorial propositions.
 

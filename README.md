@@ -15,6 +15,7 @@
 - [Методология работы и инструкции для ИИ](AGENTS.md).
 - [Реестр исходных положений — рабочая редакция](philosophy/source-propositions.ru.md).
 
+- [Конструктивность и деструктивность](philosophy/constructiveness-and-destructiveness.ru.md).
 - [Вынужденность и технологическое развитие](philosophy/technology-and-necessity.ru.md).
 - [Genesis — исследовательский проект](genesis/README.md).
 
@@ -31,6 +32,7 @@ Originator: [cresta13](https://github.com/cresta13). Artificial intelligence is 
 ### Materials
 
 - [Research methodology and AI instructions](AGENTS.md).
-- [Source propositions — working draft in Russian](philosophy/source-propositions.ru.md). English translation pending.
-- [Technology and necessity — Russian working draft](philosophy/technology-and-necessity.ru.md).
+- [Source propositions — English working draft](philosophy/source-propositions.en.md).
+- [Constructiveness and destructiveness](philosophy/constructiveness-and-destructiveness.en.md).
+- [Involuntariness and technological development](philosophy/technology-and-necessity.en.md).
 - [Genesis — research project](genesis/README.md).

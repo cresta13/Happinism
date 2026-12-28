@@ -58,7 +58,6 @@ This hypothesis belongs to [Genesis](../genesis/README.md).
 - How can voluntarily chosen difficulties be distinguished from involuntariness, including indirect circumstantial pressure?
 - What technical and resource conditions are necessary to automate all socially necessary unwanted activity?
 - How can the hypothesized feedback be investigated and distinguished from other causes of technological development?
-- Historical AI-proposed question: if an artificial system were capable of suffering and forming desires, would transferring unwanted activity transfer involuntariness? The Russian article predates the subsequent scope decision in HP-054; this question is outside the current treatise, and no claim about contemporary AI experiences is made.
 
 Empirical foundations and comparison with existing philosophical approaches remain unsystematized.
 

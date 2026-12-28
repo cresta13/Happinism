@@ -15,6 +15,9 @@
 - [Методология работы и инструкции для ИИ](AGENTS.md).
 - [Реестр исходных положений — рабочая редакция](philosophy/source-propositions.ru.md).
 
+- [Вынужденность и технологическое развитие](philosophy/technology-and-necessity.ru.md).
+- [Genesis — исследовательский проект](genesis/README.md).
+
 ## English
 
 Happinism is a philosophical concept under development. Its subject encompasses possible trajectories of human civilization, individual well-being, constructive interaction, and collaboration between human and artificial intelligence.
@@ -29,3 +32,5 @@ Originator: [cresta13](https://github.com/cresta13). Artificial intelligence is 
 
 - [Research methodology and AI instructions](AGENTS.md).
 - [Source propositions — working draft in Russian](philosophy/source-propositions.ru.md). English translation pending.
+- [Technology and necessity — Russian working draft](philosophy/technology-and-necessity.ru.md).
+- [Genesis — research project](genesis/README.md).
